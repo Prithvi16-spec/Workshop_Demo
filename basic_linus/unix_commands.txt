@@ -1,0 +1,6 @@
+notepad.exe filename
+
+mkdir - make directory
+cd - change directory
+pwd - present working directory
+ls - list all files in present working directory
